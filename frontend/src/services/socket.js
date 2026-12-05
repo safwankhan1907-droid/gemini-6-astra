@@ -8,7 +8,7 @@ const getSocketUrl = () => {
     return process.env.NEXT_PUBLIC_API_URL.replace(/\/api\/?$/, '');
   }
   if (typeof window !== 'undefined' && window.location.hostname !== 'localhost') {
-    return undefined; // Connects to same Render origin automatically
+    return undefined;
   }
   return 'http://localhost:5000';
 };
